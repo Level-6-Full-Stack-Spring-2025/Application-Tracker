@@ -1,17 +1,15 @@
-import { AppSidebar } from "@/components/app-sidebar"
-import ResumeBuilderForm from "@/components/ResumeBuilderForm"
-import { SidebarProvider, SidebarTrigger } from "@/components/ui/sidebar"
+import Navbar from "@/components/Navbar"
+import ResumeChat from "@/components/Chatbox"
+import ResumeBuilder from "@/components/ResumeBuilder"
 
 function ResumeBuilderPage() {
   return (
-    <div>
-      <SidebarProvider>
-      <AppSidebar />
-      <main className="w-full">
-        <SidebarTrigger />
-          <ResumeBuilderForm/>
-      </main>
-    </SidebarProvider>
+    <div className="min-h-screen flex flex-col bg-[#F8F6FF]">
+      <Navbar />
+
+      <div className="flex-1 flex flex-col">
+        <ResumeBuilder />
+      </div>
     </div>
   )
 }
